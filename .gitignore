@@ -1,0 +1,5 @@
+# 무시할 파일 목록(이름 적기)
+.env
+.DS_Store
+__pycache__/
+do_not_commit
